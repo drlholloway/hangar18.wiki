@@ -2,7 +2,7 @@
 
 Hangar 18 was written to diagnose this car: a 2014 Forester with the 2.5 litre FB25 engine and the CVT.
 
-From the version after 0.2.1, the app recognizes this car by its VIN the first time it connects and sets its [[Garage]] entry up for you: the definitions below, and several values per request. Before that, or to reload them, use **Settings → Manufacturer data → 2014 Forester 2.5**.
+From 0.2.2, the app recognizes this car by its VIN the first time it connects and sets its [[Garage]] entry up for you: the definitions below, and several values per request. Before that, or to reload them, use **Settings → Manufacturer data → 2014 Forester 2.5**.
 
 ## What the set contains
 
