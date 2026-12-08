@@ -17,6 +17,12 @@ Units, theme, GPS and the log settings are shared by all cars.
 - A car with no VIN yet takes the VIN of the first real car it connects to. The demo car's VIN is never adopted.
 - If the connected car is not saved, the Vehicle tab says so and the garage offers **Add it**. Until then it uses the selected car's settings.
 
+## Cars the app knows
+
+Some cars come with defaults. The first time one connects, its entry is given the manufacturer data for that model and any settings known to work on it, and a proper name if it was still called "My car". So far that is one car: the [[2014 Subaru Forester 2.5]].
+
+This happens once per car. Definitions you wrote yourself are not replaced, and anything you change afterwards stays as you set it.
+
 ## Editing
 
 Tap the pencil to change a car's name, notes or VIN, or to remove it. The garage always keeps at least one car.
