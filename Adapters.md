@@ -14,7 +14,8 @@ Hangar 18 talks to ELM327-style adapters: the small dongles that plug into the d
 ## What has actually been tested
 
 - **Veepeak classic Bluetooth adapter on Android, 2014 Subaru Forester:** a 16-minute drive, 11,571 requests, no link errors, 84 ms mean reply.
-- Everything else (Bluetooth LE adapters, the Mac's serial route) has only been tested against simulations. Reports are welcome.
+- The same adapter over Bluetooth LE connected and recorded, but lost the link after about four minutes; the cause is not known. When an adapter appears under both kinds, the app lists the Classic entry first.
+- The Mac's serial route has only been tested against simulations. Reports are welcome.
 
 ## Choosing one
 

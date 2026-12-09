@@ -2,7 +2,7 @@
 
 ## Install
 
-**Android:** on the phone, open the [latest release](https://github.com/drlholloway/hangar18/releases/latest) and download the `.apk` file. Open it; Android asks you to allow your browser to install apps. Current builds are signed with a development key, so a later, properly signed release may ask you to uninstall first.
+**Android:** on the phone, open the [latest release](https://github.com/drlholloway/hangar18/releases/latest) and download the `.apk` file. Open it; Android asks you to allow your browser to install apps. If you installed 0.2.3 or earlier, see **The app updated but will not install** in [[Troubleshooting]] before updating: it needs one uninstall.
 
 **macOS:** there is no packaged download yet. See [[Building from source]].
 

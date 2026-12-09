@@ -19,7 +19,7 @@ That is the adapter's reply time multiplied by the number of values. See **Sampl
 
 ## Recording stopped when the screen went off
 
-Keep **Keep the screen on while connected** turned on, and exclude Hangar 18 from battery optimization in Android's settings. Background recording is not yet confirmed on all phones.
+Recording with the screen off, or with another app in front, is confirmed over classic Bluetooth. If your adapter shows up twice in the list, use its **Classic** entry: the one session recorded over Bluetooth LE lost its connection after a few minutes. If it still stops, exclude Hangar 18 from battery optimization in Android's settings, and send the log: from 0.2.3 it records when the app went to the background.
 
 ## A session shows "no end record"
 
@@ -37,7 +37,7 @@ Compare it with the raw reply in the log (`rx`). If the decoding is wrong, [open
 
 ## The app updated but will not install
 
-Builds signed with a different key cannot replace each other. Uninstall the old copy first; share or copy your logs before you do, because uninstalling removes the app's own folder.
+Releases up to 0.2.3 were signed with a development key and 0.2.4 onward with the permanent one, and builds signed with different keys cannot replace each other. Copy your logs off first (**Settings → Logs → copy all to Documents**), because uninstalling removes the app's own folder and your settings. Then uninstall the old copy and install the new one. This is needed once.
 
 ## Reporting a problem
 

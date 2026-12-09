@@ -6,7 +6,7 @@ Every connection is one session and one log file. Everything the adapter says is
 
 - **Do not clear codes first** if you are chasing a fault. Clearing erases the freeze frame, which records the conditions when the code set. The app saves the freeze frame at the start of every session.
 - **Start on a cold engine** if warm-up matters to your problem (fuel trim, thermostat and coolant sensor faults usually do).
-- Leave **Keep the screen on while connected** on. Recording in the background with the screen off uses an Android foreground service that has not been confirmed on enough phones yet.
+- The screen can go off and you can use other apps: on Android a notification shows that recording continues. **Keep the screen on while connected** is only for watching the live values.
 - Decide whether you want **Record GPS position**. It adds where you drove to the log. See [[Privacy and safety]].
 
 ## While driving
@@ -18,7 +18,7 @@ Every connection is one session and one log file. Everything the adapter says is
 
 An ELM327 adapter answers one request at a time, and most answer in 50 to 100 ms. If the app asks for 40 values in turn, each one comes round less than once a second. Two settings under **Settings → Signals to record** change that:
 
-- **Several values per request**: asks for up to six fast values in one request. It works on CAN cars (nearly everything since 2008). If the car does not answer grouped requests the app notices and goes back to single ones.
+- **Several values per request** (on by default): asks for up to six fast values in one request. It works on CAN cars (nearly everything since 2008). If the car does not answer grouped requests the app notices and goes back to single ones.
 - **Fast signals only**, or turning individual signals off: fewer values, each sampled more often. Slow-changing values such as coolant temperature and long-term fuel trim are polled less often than fast ones in any case.
 
 ## A drive that suits a fuel trim problem
