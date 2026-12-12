@@ -8,26 +8,24 @@ From 0.2.2, the app recognizes this car by its VIN the first time it connects an
 
 | Key | Value | Asked of |
 | --- | --- | --- |
+| `cvt_c` | CVT fluid temperature | transmission (7E1) |
 | `learned_timing_deg` | Learned ignition timing | engine (7E0) |
 | `inj_pw_ms` | Injector pulse width | engine |
 | `pedal_pct` | Accelerator pedal | engine |
 | `maf_v` | Air flow sensor voltage | engine |
 | `vvt_in_r_deg`, `vvt_in_l_deg` | Intake cam advance, right and left | engine |
 | `target_rpm` | Target idle speed | engine |
-| `alt_duty_pct` | Alternator duty (unconfirmed) | engine |
 | `batt_a`, `batt_c` | Battery current and temperature | engine |
 | `oil_level_ok` | Oil level switch | engine |
 
 ## How sure these are
 
-On a drive in December 2026 all eleven engine values answered, and ten looked plausible at idle and on the road: injector pulse width around 2.7 ms at idle, air flow sensor 1.1 to 2.5 V, battery current a few amps, target idle 650 rpm warm.
+On drives in December 2026 the ten engine values answered and looked plausible at idle and on the road: injector pulse width around 2.7 ms at idle, air flow sensor 1.1 to 2.5 V, battery current a few amps, target idle 650 rpm warm.
 
-Two things did not hold up:
+- **CVT fluid temperature** is identifier `10D2` on the transmission computer (`7E1`), raw value minus 50. This car lists it, other Subaru CVT owners report the same identifier, and it read 63 °C beside 61 °C coolant on a warm restart. It has not yet been watched through a warm-up, so compare it with coolant on a cold start: it should begin near the outside temperature and climb more slowly. The identifier usually published (`1017`) is refused by this car.
+- **Alternator duty** (`10B2`) was removed. It never moved from 66 to 68, so it is something else.
 
-- **CVT fluid temperature.** The identifier owners publish for Torque and ScanGauge (`1017`, asked of the transmission at `7E1`) is refused by this car's transmission computer with "request out of range". It has been removed from the set until the right one is found.
-- **Alternator duty** read 67 on every sample. A value that never moves is probably something else.
-
-Turn on **List what the car offers** for one session. The engine computer on this model announces well over a hundred identifiers, most of which nobody has published a meaning for; the log will hold a raw reading of each, and of whatever the transmission computer has.
+A session with **List what the car offers** on found 112 identifiers on the engine computer and 61 on the transmission computer, most of which nobody has published a meaning for.
 
 ## Standard values
 
